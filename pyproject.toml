@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-uncensored-lm"
+version = "0.1.0"
+description = "From-scratch and open-weight local language models sized for 8 GB NVIDIA GPUs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Local Uncensored LM contributors" }]
+keywords = ["pytorch", "transformer", "qlora", "llm"]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+open = [
+    "transformers>=4.44.0",
+    "peft>=0.12.0",
+    "accelerate>=0.33.0",
+    "datasets>=2.19.0",
+    "sentencepiece>=0.2.0",
+    "protobuf>=4.25.0",
+    "safetensors>=0.4.3",
+]
+cuda = [
+    "bitsandbytes>=0.43.3",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+lm-hardware = "lmkit.hardware:main"
+lm-train = "from_scratch.train:main"
+lm-chat = "from_scratch.generate:main"
+lm-abliterate = "open_base.abliterate:main"
+lm-qlora = "open_base.qlora:main"
+lm-base-chat = "open_base.chat:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lmkit*", "from_scratch*", "open_base*"]
+
+[tool.setuptools.package-data]
+open_base = ["prompts/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --tb=short"

@@ -1,0 +1,21 @@
+# Install PyTorch first, from the index that matches this machine.
+# setup.sh / setup.ps1 do that. A CPU wheel, a CUDA wheel, and the macOS wheel
+# are different packages, so torch is intentionally not pinned here.
+#
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements.txt
+#
+# bitsandbytes is required for 4-bit NF4 QLoRA on NVIDIA GPUs. It has no CPU
+# build. The setup scripts retry without it if this install fails, and the
+# from-scratch track does not need it.
+
+numpy>=1.24
+pytest>=8.0
+transformers>=4.44.0
+peft>=0.12.0
+accelerate>=0.33.0
+datasets>=2.19.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+safetensors>=0.4.3
+bitsandbytes>=0.43.3

@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Training artifacts. Checkpoints are large and machine-local.
+runs/
+outputs/
+checkpoints/
+wandb/
+*.pt
+*.bin
+*.safetensors
+*.tmp
+
+# Local datasets the user drops beside the repo.
+data/private/
+data/raw/

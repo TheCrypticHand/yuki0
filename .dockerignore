@@ -1,0 +1,16 @@
+.git
+.venv
+.pytest_cache
+.mypy_cache
+.ruff_cache
+__pycache__
+**/__pycache__
+runs
+outputs
+checkpoints
+*.pt
+*.bin
+*.safetensors
+tests
+data/private
+data/raw

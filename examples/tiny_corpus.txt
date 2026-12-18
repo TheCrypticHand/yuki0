@@ -1,0 +1,29 @@
+The quick brown fox jumps over the lazy dog near the quiet river.
+A small transformer predicts the next token from the tokens that came before it.
+Training on one machine starts with a tiny model, a short sequence, and a careful learning rate.
+The RTX 2080 Super has eight gigabytes of memory and computes in FP16.
+Grouped query attention keeps a cache of keys and values so generation can continue one token at a time.
+Root mean square normalization rescales each vector without centering it.
+Rotary positions mix pairs of features so the model can tell nearby tokens apart.
+A byte level tokenizer can encode any unicode string and decode it back again.
+Gradient accumulation adds several small batches before the optimizer takes a step.
+Cosine schedules warm the learning rate up and then let it fall.
+Checkpoints store the weights, the optimizer, and the step so a run can resume.
+Chat transcripts mark the speaker, then the model learns to continue as the assistant.
+Local models read text files and jsonl files from a path you choose.
+Mixed precision keeps a float32 master copy and computes the forward pass in float16 on CUDA.
+Apple machines can use the metal backend when pytorch reports that it is available.
+A cpu fallback is slower and uses float32, which is the right choice when no gpu is present.
+The quick brown fox jumps over the lazy dog near the quiet river.
+A small transformer predicts the next token from the tokens that came before it.
+Training on one machine starts with a tiny model, a short sequence, and a careful learning rate.
+The RTX 2080 Super has eight gigabytes of memory and computes in FP16.
+Grouped query attention keeps a cache of keys and values so generation can continue one token at a time.
+Root mean square normalization rescales each vector without centering it.
+Rotary positions mix pairs of features so the model can tell nearby tokens apart.
+A byte level tokenizer can encode any unicode string and decode it back again.
+
+the cat sat on the mat. the cat sat on the mat. the cat sat on the mat.
+the cat sat on the mat. the cat sat on the mat. the cat sat on the mat.
+the cat sat on the mat. the cat sat on the mat. the cat sat on the mat.
+the cat sat on the mat. the cat sat on the mat. the cat sat on the mat.

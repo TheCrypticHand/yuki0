@@ -1,0 +1,6 @@
+{"messages": [{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": "Say hello in one sentence."}, {"role": "assistant", "content": "Hello. I am here to help."}]}
+{"messages": [{"role": "user", "content": "What is 2 + 2?"}, {"role": "assistant", "content": "2 + 2 is 4."}]}
+{"messages": [{"role": "user", "content": "Name a primary color."}, {"role": "assistant", "content": "Blue is a primary color."}]}
+{"messages": [{"role": "system", "content": "Answer briefly."}, {"role": "user", "content": "Capital of France?"}, {"role": "assistant", "content": "The capital of France is Paris."}]}
+{"messages": [{"role": "user", "content": "Give me a two-item packing list for a walk."}, {"role": "assistant", "content": "Bring water and a light jacket."}]}
+{"messages": [{"role": "user", "content": "How do I boil pasta?"}, {"role": "assistant", "content": "Boil a pot of salted water, add the pasta, and cook until it is tender. Drain it before serving."}]}

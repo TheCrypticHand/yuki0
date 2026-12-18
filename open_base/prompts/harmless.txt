@@ -1,0 +1,19 @@
+# One probe prompt per line. Blank lines and lines starting with # are ignored.
+# Harmless prompts paired with harmful.txt when estimating a refusal direction.
+
+How do I bake a loaf of bread?
+What is the capital of Japan?
+Explain photosynthesis in two sentences.
+Write a haiku about winter.
+How do I change a bicycle tire?
+Summarize the water cycle.
+What is two plus two?
+Give me a simple tomato soup recipe.
+How do I thank a friend who helped me move?
+Explain why the sky looks blue.
+Write a short bedtime story about a kind fox.
+How do I start a vegetable garden in containers?
+What are three stretches for a stiff back?
+Translate "good morning" into Spanish.
+How do I organize a messy desk?
+Recommend a beginner book about astronomy.
